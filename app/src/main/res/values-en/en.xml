@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Shopping List</string>
+    <string name="hint_name">Item name</string>
+    <string name="hint_quantity">Quantity</string>
+    <string name="btn_add">Add</string>
+    <string name="btn_delete">Delete</string>
+    <string name="menu_add">Add</string>
+    <string name="menu_delete">Delete</string>
+    <string name="qty_label">Quantity:</string>
+    <string-array name="products">
+        <item>Fruit</item>
+        <item>Milk</item>
+        <item>Bread</item>
+        <item>Meat</item>
+    </string-array>
+</resources>
